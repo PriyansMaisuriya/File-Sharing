@@ -52,7 +52,7 @@ git clone https://github.com/PriyansMaisuriya/File-Sharing
 Move into the project folder:
 
 ```bash
-cd QR-Code-File-Sharing
+cd File-Sharing
 ```
 
 Install the required libraries:
