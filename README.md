@@ -46,7 +46,7 @@ QR-Code-File-Sharing/
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/QR-Code-File-Sharing.git
+git clone https://github.com/Priyans Maisuriya/QR-Code-File-Sharing.git
 ```
 
 Move into the project folder:
